@@ -1,0 +1,2404 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+
+<meta name="robots" content="nofollow">
+
+
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://ras-embedded-systems.github.io/RAS304DataSheetTemplate/08-Resources/Resources/">
+      
+      
+        <link rel="prev" href="../../07-Hardware%20V2.0/Hardware%20V2.0/">
+      
+      
+        <link rel="next" href="../../Appendix/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../static/logo304.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+            
+
+    
+
+    
+      
+        <title>Resources - RAS 304 Data Sheet Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+
+
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#overview" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="RAS 304 Data Sheet Template" class="md-header__button md-logo" aria-label="RAS 304 Data Sheet Template" data-md-component="logo">
+      
+  <img src="../../static/logo304.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RAS 304 Data Sheet Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Resources
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/ras-embedded-systems/RAS304DataSheetTemplate" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Welcome
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../01-Block-Diagram/Block-Diagram/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  01 Block Diagram
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../02-Component-Selection/Component-Selection/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  02 Component Selection
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../03-BOM/BOM/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  03 BOM
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../04-Schematic/schematic/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  04 Schematic
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../05-Power-Budget/Power-Budget/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  05 Power Budget
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../06-PCB/PCB/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  06 PCB
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../07-Hardware%20V2.0/Hardware%20V2.0/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  07 Hardware V2.0
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  08 Resources
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Appendix/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Appendix
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="RAS 304 Data Sheet Template" class="md-nav__button md-logo" aria-label="RAS 304 Data Sheet Template" data-md-component="logo">
+      
+  <img src="../../static/logo304.svg" alt="logo">
+
+    </a>
+    RAS 304 Data Sheet Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/ras-embedded-systems/RAS304DataSheetTemplate" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../01-Block-Diagram/Block-Diagram/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    01 Block Diagram
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../02-Component-Selection/Component-Selection/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    02 Component Selection
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../03-BOM/BOM/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    03 BOM
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../04-Schematic/schematic/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    04 Schematic
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../05-Power-Budget/Power-Budget/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    05 Power Budget
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../06-PCB/PCB/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    06 PCB
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../07-Hardware%20V2.0/Hardware%20V2.0/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    07 Hardware V2.0
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Resources
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    08 Resources
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filessystemsystemh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/system/system.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filessystempinsh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/system/pins.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filesuartuart1h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/uart/uart1.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filesuartuart2h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/uart/uart2.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filesuartuart3h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/uart/uart3.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-pi-31415" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define pi 3.1415
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_1-0xffa25d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_1 0xFFA25D
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_2-0xff629d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_2 0xFF629D
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_3-0xffe21d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_3 0xFFE21D
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_4-0xff22dd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_4 0xFF22DD
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_5-0xff02fd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_5 0xFF02FD
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_6-0xffc23d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_6 0xFFC23D
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_7-0xffe01f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_7 0xFFE01F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_8-0xffa857" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_8 0xFFA857
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_9-0xff906f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_9 0xFF906F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_0-0xff9867" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_0 0xFF9867
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_hash-0xffb04f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_Hash 0xFFB04F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_star-0xff6897" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_Star 0xFF6897
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_up-0xff18e7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_up 0xFF18E7
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_left-0xff10ef" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_left 0xFF10EF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_ok-0xff38c7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_ok 0xFF38C7
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_right-0xff5aa5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_right 0xFF5AA5
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_down-0xff4ab5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_down 0xFF4AB5
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-none-0x000000" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define None 0x000000
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="define None 0x000000">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#resouces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resouces
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../Appendix/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filessystemsystemh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/system/system.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filessystempinsh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/system/pins.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filesuartuart1h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/uart/uart1.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filesuartuart2h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/uart/uart2.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include-mcc_generated_filesuartuart3h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include "mcc_generated_files/uart/uart3.h"
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#include_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        include
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-pi-31415" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define pi 3.1415
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_1-0xffa25d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_1 0xFFA25D
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_2-0xff629d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_2 0xFF629D
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_3-0xffe21d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_3 0xFFE21D
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_4-0xff22dd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_4 0xFF22DD
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_5-0xff02fd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_5 0xFF02FD
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_6-0xffc23d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_6 0xFFC23D
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_7-0xffe01f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_7 0xFFE01F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_8-0xffa857" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_8 0xFFA857
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_9-0xff906f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_9 0xFF906F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_0-0xff9867" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_0 0xFF9867
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_hash-0xffb04f" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_Hash 0xFFB04F
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_star-0xff6897" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_Star 0xFF6897
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_up-0xff18e7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_up 0xFF18E7
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_left-0xff10ef" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_left 0xFF10EF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_ok-0xff38c7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_ok 0xFF38C7
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_right-0xff5aa5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_right 0xFF5AA5
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-ir_down-0xff4ab5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define IR_down 0xFF4AB5
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#define-none-0x000000" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        define None 0x000000
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="define None 0x000000">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#resouces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resouces
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation">
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Welcome
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="./" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    08 Resources
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/ras-embedded-systems/RAS304DataSheetTemplate/edit/main/docs/08-Resources/Resources.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"></path></svg>
+    </a>
+  
+  
+
+
+<h2 id="overview">Overview</h2>
+<p>This page has the code and MPLAB project files</p>
+<h1 id="include-mcc_generated_filessystemsystemh">include "mcc_generated_files/system/system.h"</h1>
+<h1 id="include-mcc_generated_filessystempinsh">include "mcc_generated_files/system/pins.h"</h1>
+<h1 id="include-mcc_generated_filesuartuart1h">include "mcc_generated_files/uart/uart1.h"</h1>
+<h1 id="include-mcc_generated_filesuartuart2h">include "mcc_generated_files/uart/uart2.h"</h1>
+<h1 id="include-mcc_generated_filesuartuart3h">include "mcc_generated_files/uart/uart3.h"</h1>
+<h1 id="include">include <stdint.h></stdint.h></h1>
+<h1 id="include_1">include <stdbool.h></stdbool.h></h1>
+<h1 id="include_2">include <math.h></math.h></h1>
+<h1 id="define-pi-31415">define pi 3.1415</h1>
+<h1 id="define-ir_1-0xffa25d">define IR_1        0xFFA25D</h1>
+<h1 id="define-ir_2-0xff629d">define IR_2        0xFF629D</h1>
+<h1 id="define-ir_3-0xffe21d">define IR_3        0xFFE21D</h1>
+<h1 id="define-ir_4-0xff22dd">define IR_4        0xFF22DD</h1>
+<h1 id="define-ir_5-0xff02fd">define IR_5        0xFF02FD</h1>
+<h1 id="define-ir_6-0xffc23d">define IR_6        0xFFC23D</h1>
+<h1 id="define-ir_7-0xffe01f">define IR_7        0xFFE01F</h1>
+<h1 id="define-ir_8-0xffa857">define IR_8        0xFFA857</h1>
+<h1 id="define-ir_9-0xff906f">define IR_9        0xFF906F</h1>
+<h1 id="define-ir_0-0xff9867">define IR_0        0xFF9867</h1>
+<h1 id="define-ir_hash-0xffb04f">define IR_Hash     0xFFB04F</h1>
+<h1 id="define-ir_star-0xff6897">define IR_Star     0xFF6897</h1>
+<h1 id="define-ir_up-0xff18e7">define IR_up       0xFF18E7</h1>
+<h1 id="define-ir_left-0xff10ef">define IR_left     0xFF10EF</h1>
+<h1 id="define-ir_ok-0xff38c7">define IR_ok       0xFF38C7</h1>
+<h1 id="define-ir_right-0xff5aa5">define IR_right    0xFF5AA5</h1>
+<h1 id="define-ir_down-0xff4ab5">define IR_down     0xFF4AB5</h1>
+<h1 id="define-none-0x000000">define None     0x000000</h1>
+<p>volatile uint32_t IR_IN = 0;</p>
+<p>bool JointControl = false;
+bool WorldFrame = false;</p>
+<p>float rx1Data;
+float rx2Data;
+float rx3Data;</p>
+<p>double L1;
+double L2;
+double L3;</p>
+<p>double the0;
+double the1;
+double the2;</p>
+<p>float px;
+float py;
+float pz;</p>
+<p>double r, X, D;
+double theta0, theta1, theta2;
+double solution_1j1, solution_1j2, solution_1j3, solution_2j1, solution_2j2, solution_2j3;</p>
+<p>double Forward_Kinematics(double the0, double the1, double the2, double L1, double L2, double L3)
+{
+    px = cos(the0)<em>(L1 + L2</em>cos(the1) + L3<em>cos(the1 - the2));
+    py = sin(the0)</em>(L1 + L2<em>cos(the1) + L3</em>cos(the1 - the2));
+    pz = L2<em>sin(the1) - L3</em>sin(the1 - the2);
+    return (px, py, pz);
+}</p>
+<p>// Convert radians to degrees
+double radToDeg(double rad)
+{
+    return rad * (180.0 / pi);
+}</p>
+<p>// Inverse Kinematics
+// Returns 1 if reachable, 0 if unreachable
+// Returns 1 if reachable, 0 if unreachable
+int inverseKinematics(double PX, double PY, double PZ, double L1, double L2, double L3)
+{
+    r = sqrt(PX * PX + PY * PY);
+    theta0 = atan2(PY, PX);</p>
+<pre><code>X = r - L1;
+D = (X * X + PZ * PZ - L2 * L2 - L3 * L3) / (2.0 * L2 * L3);
+
+// Check if target is reachable
+if (D &lt; -1.0 || D &gt; 1.0)
+{
+    return 0;
+}
+
+// Solution 1: Positive elbow configuration
+theta2 = acos(D);
+theta1 = atan2(PZ, X) - atan2(L3 * sin(theta2), L2 + L3 * cos(theta2));
+
+solution_1j1 = radToDeg(theta0);
+solution_1j2 = radToDeg(theta1);
+solution_1j3 = radToDeg(theta2);
+
+// Solution 2: Negative elbow configuration
+theta2 = -acos(D);
+theta1 = atan2(PZ, X) - atan2(L3 * sin(theta2), L2 + L3 * cos(theta2));
+
+solution_2j1 = radToDeg(theta0);
+solution_2j2 = radToDeg(theta1);
+solution_2j3 = radToDeg(theta2);
+
+return 1;
+</code></pre>
+<p>}</p>
+<p>uint32_t Read_IR(void)
+{
+    uint32_t code = 0;
+    uint16_t timeout = 0;</p>
+<pre><code>// 1. Wait for 9ms LOW start pulse (with timeout so it never hangs)
+while (IO_RA2_GetValue() == 0) {
+    __delay_us(100);
+    if (++timeout &gt; 110) return 0; // &gt;11ms = invalid noise
+}
+if (timeout &lt; 70) return 0; // &lt;7ms = too short to be NEC start pulse
+
+// 2. Wait for 4.5ms HIGH space
+timeout = 0;
+while (IO_RA2_GetValue() == 1) {
+    __delay_us(100);
+    if (++timeout &gt; 60) return 0; // &gt;6ms = invalid or repeat code
+}
+if (timeout &lt; 30) return 0; // &lt;3ms = repeat code (button held down)
+
+// 3. Read all 32 bits
+for (uint8_t i = 0; i &lt; 32; i++) {
+    // Wait out the 560us LOW burst
+    timeout = 0;
+    while (IO_RA2_GetValue() == 0) {
+        __delay_us(50);
+        if (++timeout &gt; 20) return 0;
+    }
+
+    // Measure how long the HIGH pulse lasts
+    timeout = 0;
+    while (IO_RA2_GetValue() == 1) {
+        __delay_us(50);
+        if (++timeout &gt; 45) return 0;
+    }
+
+    // Shift previous bits left
+    code &lt;&lt;= 1;
+
+    // If HIGH lasted longer than ~1.1ms (22 * 50us), it's a '1'
+    if (timeout &gt; 22) {
+        code |= 1;
+    }
+}
+
+return code;
+</code></pre>
+<p>}</p>
+<p>// Helper function: converts IR hex code to digit 0-9 (returns -1 if not a number)
+int8_t IR_To_Digit(uint32_t code) {
+    switch (code) {
+        case IR_0: return 0;
+        case IR_1: return 1;
+        case IR_2: return 2;
+        case IR_3: return 3;
+        case IR_4: return 4;
+        case IR_5: return 5;
+        case IR_6: return 6;
+        case IR_7: return 7;
+        case IR_8: return 8;
+        case IR_9: return 9;
+        default:   return -1;
+    }
+}</p>
+<p>int main(void)
+{
+    SYSTEM_Initialize();</p>
+<pre><code>// Starting mode select
+while(1){
+    IO_RF3_SetLow();
+
+    // Check if IR sensor on RA3 pulled the line LOW (signal starting)
+    if (IO_RA2_GetValue() == 0)
+    {
+        IR_IN = Read_IR();
+    }
+
+    // Check which button was pressed
+    if (IR_IN == IR_left)
+    { 
+        JointControl = true;
+        WorldFrame = false;
+
+        IO_RA6_SetHigh();
+        IO_RA7_SetLow(); 
+        IR_IN = 0; // Reset after handling
+    } 
+    else if (IR_IN == IR_right) 
+    { 
+        JointControl = false; 
+        WorldFrame = true;
+
+        IO_RA6_SetLow(); 
+        IO_RA7_SetHigh(); 
+        IR_IN = 0; // Reset after handling
+    }
+
+    //_________________________________________
+
+    // Joint control system
+    while (JointControl == true)
+    {
+        // 1. Poll RA2 continuously (NO __delay_ms at bottom of loop!)
+        if (IO_RA2_GetValue() == 0) {
+            IR_IN = Read_IR();
+        }
+
+        // 2. Check if user pressed RIGHT to switch to WorldFrame mode
+        if (IR_IN == IR_right) {
+            JointControl = false;
+            WorldFrame = true;
+
+            IO_RA6_SetLow();
+            IO_RA7_SetHigh();
+            IR_IN = 0;
+            break; // Exits the JointControl while-loop cleanly
+        }
+
+        // 3. If user pressed STAR (*), enter 3 joint angles via keypad + OK
+        if (IR_IN == IR_Star)
+        {
+            IR_IN = 0;
+            float enteredValues[3] = {0.0f, 0.0f, 0.0f};
+
+            // Quick 200ms blink on RA6 to confirm STAR (*) entered keypad mode
+            IO_RA6_SetLow();
+            __delay_ms(200);
+            IO_RA6_SetHigh();
+
+            for (uint8_t joint = 0; joint &lt; 3; joint++) {
+                float currentNumber = 0.0f;
+                float sign = 1.0f; // 1.0 for positive, -1.0 for negative
+
+                // Read digits until user presses OK for this joint
+                while (1) {
+                    if (IO_RA2_GetValue() == 0) {
+                        IR_IN = Read_IR();
+                    }
+
+                    if (IR_IN == IR_ok) {
+                        IR_IN = 0;
+
+                        // Two distinct 150ms blinks on RA6 to confirm OK saved this joint
+                        IO_RA6_SetLow();
+                        __delay_ms(150);
+                        IO_RA6_SetHigh();
+                        __delay_ms(150);
+                        IO_RA6_SetLow();
+                        __delay_ms(150);
+                        IO_RA6_SetHigh();
+                        break; // Done entering this joint angle, move to next
+                    }
+
+                    // Press HASH (#) to toggle negative sign (-)
+                    if (IR_IN == IR_Hash) {
+                        sign = -sign;
+                        IR_IN = 0;
+
+                        // Single 150ms blink to confirm HASH (#) flipped sign
+                        IO_RA6_SetLow();
+                        __delay_ms(150);
+                        IO_RA6_SetHigh();
+                    }
+
+                    int8_t digit = IR_To_Digit(IR_IN);
+                    if (digit &gt;= 0) {
+                        currentNumber = (currentNumber * 10.0f) + digit;
+                        IR_IN = 0;
+
+                        // Single 150ms blink to confirm DIGIT (0-9) registered
+                        IO_RA6_SetLow();
+                        __delay_ms(150);
+                        IO_RA6_SetHigh();
+                    }
+                    else if (IR_IN != 0) {
+                        // Button was read by sensor, but hex code didn't match 0-9, #, or OK!
+                        // Three rapid 50ms flickers on RA6 warn you that this button's #define is wrong
+                        for (uint8_t w = 0; w &lt; 3; w++) {
+                            IO_RA6_SetLow();
+                            __delay_ms(50);
+                            IO_RA6_SetHigh();
+                            __delay_ms(50);
+                        }
+                        IR_IN = 0;
+                    }
+                }
+                enteredValues[joint] = currentNumber * sign;
+            }
+
+            // Save the 3 entered joint angles (in degrees)
+            rx1Data = enteredValues[0];
+            rx2Data = enteredValues[1];
+            rx3Data = enteredValues[2];
+
+            // Update current joint angles in radians and run Forward Kinematics
+            the0 = rx1Data * (pi / 180.0);
+            the1 = rx2Data * (pi / 180.0);
+            the2 = rx3Data * (pi / 180.0);
+            Forward_Kinematics(the0, the1, the2, L1, L2, L3);
+
+            // 4. Send updated joint angles once over UART1, UART2, and UART3
+            while (!UART1_IsTxReady());
+            while (!UART2_IsTxReady());
+            while (!UART3_IsTxReady());
+
+            UART1_Write((uint8_t)rx1Data);
+            UART2_Write((uint8_t)rx2Data);
+            UART3_Write((uint8_t)rx3Data);
+        }
+    }
+    // end of joint control system
+
+
+
+    // World frame control system
+    while (WorldFrame == true)
+    {
+        // 1. Poll RA2 continuously (NO __delay_ms at bottom of loop!)
+        if (IO_RA2_GetValue() == 0) {
+            IR_IN = Read_IR();
+        }
+
+        // 2. Check if user pressed LEFT to switch back to JointControl mode
+        if (IR_IN == IR_left) {
+            JointControl = true;
+            WorldFrame = false;
+
+            IO_RA6_SetHigh();
+            IO_RA7_SetLow();
+            IR_IN = 0;
+            break; // Exits the WorldFrame while-loop cleanly
+        }
+
+        // 3. If user pressed STAR (*), enter X, Y, Z coordinates via keypad + OK
+        if (IR_IN == IR_Star)
+        {
+            IR_IN = 0;
+            float enteredCoords[3] = {0.0f, 0.0f, 0.0f};
+
+            // Quick 200ms blink on RA7 to confirm STAR (*) entered coordinate mode
+            IO_RA7_SetLow();
+            __delay_ms(200);
+            IO_RA7_SetHigh();
+
+            for (uint8_t axis = 0; axis &lt; 3; axis++) {
+                float currentNumber = 0.0f;
+                float sign = 1.0f; // 1.0 for positive, -1.0 for negative
+
+                // Read digits until user presses OK for this axis (X, Y, then Z)
+                while (1) {
+                    if (IO_RA2_GetValue() == 0) {
+                        IR_IN = Read_IR();
+                    }
+
+                    if (IR_IN == IR_ok) {
+                        IR_IN = 0;
+
+                        // Two distinct 150ms blinks on RA7 to confirm OK saved this axis
+                        IO_RA7_SetLow();
+                        __delay_ms(150);
+                        IO_RA7_SetHigh();
+                        __delay_ms(150);
+                        IO_RA7_SetLow();
+                        __delay_ms(150);
+                        IO_RA7_SetHigh();
+                        break; // Done entering this coordinate, move to next axis
+                    }
+
+                    // Press HASH (#) to toggle negative sign (-)
+                    if (IR_IN == IR_Hash) {
+                        sign = -sign;
+                        IR_IN = 0;
+
+                        // Single 150ms blink to confirm HASH (#) flipped sign
+                        IO_RA7_SetLow();
+                        __delay_ms(150);
+                        IO_RA7_SetHigh();
+                    }
+
+                    int8_t digit = IR_To_Digit(IR_IN);
+                    if (digit &gt;= 0) {
+                        currentNumber = (currentNumber * 10.0f) + digit;
+                        IR_IN = 0;
+
+                        // Single 150ms blink to confirm DIGIT (0-9) registered
+                        IO_RA7_SetLow();
+                        __delay_ms(150);
+                        IO_RA7_SetHigh();
+                    }
+                    else if (IR_IN != 0) {
+                        // Unrecognized button: 3 rapid 50ms flickers on RA7
+                        for (uint8_t w = 0; w &lt; 3; w++) {
+                            IO_RA7_SetLow();
+                            __delay_ms(50);
+                            IO_RA7_SetHigh();
+                            __delay_ms(50);
+                        }
+                        IR_IN = 0;
+                    }
+                }
+                enteredCoords[axis] = currentNumber * sign;
+            }
+
+            // Save entered X, Y, Z target coordinates
+            px = enteredCoords[0];
+            py = enteredCoords[1];
+            pz = enteredCoords[2];
+
+            // Run Inverse Kinematics to find required joint angles
+            int reachable = inverseKinematics(px, py, pz, L1, L2, L3);
+
+            if (reachable == 1) {
+                // Use Solution 1 joint angles (in degrees) for the 3 motors
+                rx1Data = (float)solution_1j1;
+                rx2Data = (float)solution_1j2;
+                rx3Data = (float)solution_1j3;
+
+                // Update current joint angles in radians
+                the0 = solution_1j1 * (pi / 180.0);
+                the1 = solution_1j2 * (pi / 180.0);
+                the2 = solution_1j3 * (pi / 180.0);
+
+                // 4. Send calculated joint angles once over UART1, UART2, and UART3
+                while (!UART1_IsTxReady());
+                while (!UART2_IsTxReady());
+                while (!UART3_IsTxReady());
+
+                UART1_Write((uint8_t)rx1Data);
+                UART2_Write((uint8_t)rx2Data);
+                UART3_Write((uint8_t)rx3Data);
+
+                // One long 500ms blink on RA7 to confirm IK math passed &amp; UART sent!
+                IO_RA7_SetLow();
+                __delay_ms(500);
+                IO_RA7_SetHigh();
+            } 
+            else {
+                // Target out of reach: 4 rapid blinks on RA7 as an error alert
+                for (uint8_t b = 0; b &lt; 4; b++) {
+                    IO_RA7_SetLow();
+                    __delay_ms(60);
+                    IO_RA7_SetHigh();
+                    __delay_ms(60);
+                }
+            }
+        }
+    }
+    // end of world frame control system
+}
+</code></pre>
+<p>}</p>
+<h2 id="resouces">Resouces</h2>
+<p>The code as a Zip folder of the project <a href="../RobotLeg.X.zip"><em>here</em></a>.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="../../07-Hardware%20V2.0/Hardware%20V2.0/" class="md-footer__link md-footer__link--prev" aria-label="Previous: HArdware V2.0">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                HArdware V2.0
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../Appendix/" class="md-footer__link md-footer__link--next" aria-label="Next: Appendix - Main Page">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Appendix - Main Page
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2025 team-name-here
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="/2025_fall" target="_blank" rel="noopener" title="2023 Site" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M64 48h112v88c0 39.8 32.2 72 72 72h88v240c0 8.8-7.2 16-16 16H64c-8.8 0-16-7.2-16-16V64c0-8.8 7.2-16 16-16m160 19.9 92.1 92.1H248c-13.3 0-24-10.7-24-24zM64 0C28.7 0 0 28.7 0 64v384c0 35.3 28.7 64 64 64h256c35.3 0 64-28.7 64-64V186.5c0-17-6.7-33.3-18.7-45.3L242.7 18.7C230.7 6.7 214.5 0 197.5 0zm106.2 295.6c8.6-10.1 7.5-25.2-2.6-33.8s-25.2-7.5-33.8 2.6l-48 56c-7.7 9-7.7 22.2 0 31.2l48 56c8.6 10.1 23.8 11.2 33.8 2.6s11.2-23.8 2.6-33.8L135.6 336zm80-31.2c-8.6-10.1-23.8-11.2-33.8-2.6s-11.2 23.8-2.6 33.8l34.6 40.4-34.6 40.4c-8.6 10.1-7.5 25.2 2.6 33.8s25.2 7.5 33.8-2.6l48-56c7.7-9 7.7-22.2 0-31.2z"></path></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "toc.follow", "navigation.top", "navigation.path", "navigation.indexes", "navigation.prune", "content.action.edit", "navigation.footer"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
